@@ -1,0 +1,7 @@
+Tests: fsck
+Depends: @, xxd
+Restrictions: allow-stderr
+
+Tests: create-files
+Depends: @
+Restrictions: isolation-machine, needs-root
