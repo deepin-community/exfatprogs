@@ -1,0 +1,12 @@
+#!/bin/bash
+
+export PATH="/usr/sbin:$PATH"
+
+set -e
+
+export TESTDIR="${AUTOPKGTEST_TMP}/fsck_tests"
+
+cp -r ./tests "$TESTDIR"
+cd "$TESTDIR"
+
+./test_fsck.sh
